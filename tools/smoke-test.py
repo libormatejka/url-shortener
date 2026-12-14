@@ -15,7 +15,7 @@ import urllib.parse
 import urllib.request
 
 email, password = sys.argv[1], sys.argv[2]
-base = sys.argv[3] if len(sys.argv) > 3 else 'http://localhost:8081'
+base = sys.argv[3] if len(sys.argv) > 3 else 'http://url-shortener.localhost'
 
 opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 failures = []
@@ -54,7 +54,7 @@ def check(path, expected_status=200, expected_text=None, expect_layout=False):
     return url, html
 
 
-check('/', 200, 'Clown Web')
+check('/', 200, 'BatBoy.cz')
 check('/o-nas/', 200, 'O nás')
 check('/o-projektu/', 200, 'O projektu')
 check('/neexistuje/', 404)
