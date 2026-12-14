@@ -16,3 +16,5 @@
 .vscode/
 deployment.log
 qa/phpcs/*.cache
+/composer.dev.json
+/composer.dev.lock
